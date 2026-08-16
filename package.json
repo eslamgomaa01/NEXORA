@@ -1,0 +1,41 @@
+{
+  "name": "auracommerce-enterprise",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Full-Stack E-Commerce Platform with Dual-Database Architecture",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:backend": "npm run build --prefix backend",
+    "start:backend": "npm run start --prefix backend",
+    "start:frontend": "npm run start --prefix frontend",
+    "lint": "npm run lint --prefix frontend && npm run lint --prefix backend",
+    "lint:frontend": "npm run lint --prefix frontend",
+    "lint:backend": "npm run lint --prefix backend",
+    "test": "npm run test --prefix backend",
+    "test:backend": "npm run test --prefix backend",
+    "test:routes": "node tests/verifyRoutes.js",
+    "health": "node scripts/health-check.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "nextjs",
+    "react",
+    "nodejs",
+    "express",
+    "postgresql",
+    "mongodb",
+    "tailwind",
+    "bootstrap5",
+    "enterprise"
+  ],
+  "author": "AuraCommerce Engineering Team",
+  "license": "MIT"
+}

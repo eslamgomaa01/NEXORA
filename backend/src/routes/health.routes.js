@@ -1,0 +1,9 @@
+const express = require('express');
+const HealthController = require('../controllers/health.controller');
+
+const router = express.Router();
+
+router.get('/', HealthController.getHealth);
+router.get('/ping', HealthController.getPing);
+
+module.exports = router;
